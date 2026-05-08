@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crack the Combination</title>
+    <link rel="stylesheet" type="text/css" href="combo.css">
+    <script src="combo.js" defer></script>
+</head>
+
+<body>
+    <div class="game-container" id="gameRoot">
+        
+        <header class="game-header">
+            <img class="padlock-img" src="padlock1.PNG" alt="padlock icon">
+            <h1>CRACK THE COMBINATION</h1>
+        </header>
+        
+        <div class="sub">BREAK THE SECRET CODE</div>
+
+        <div class="code-slots" id="slotVisual"></div>
+        <div class="attempt-indicator" id="attemptDisplay">Attempt #0 of 0</div>
+        <div class="feedback" id="feedbackMsg">&#x1f872; TAKE A GUESS</div>
+
+        <div class="guess-input-area">
+            <input type="text" id="guessInput" placeholder=" 1 2 3 4 " autocomplete="off" inputmode="numeric">
+        </div>
+
+        <div class="button-group">
+            <button id="submitGuess" class="button-primary">&#x1f50d; SUBMIT GUESS</button>
+            <button id="resetGame" class="button-reset">&#x27f3; NEW GAME</button>
+        </div>
+
+        <div class="menu-btns" id="difficulty">
+            <button data-diff="1" class="difficulty-btn">EASY</button>
+            <button data-diff="2" class="difficulty-btn">NORMAL</button>
+            <button data-diff="3" class="difficulty-btn">HARD</button>
+            <button id="infoBtn" class="difficulty-btn">GAME INFO</button>
+        </div>
+
+        <div class="info" id="infoMsg">
+            abc
+        </div>
+    </div>
+</body>
+</html>
